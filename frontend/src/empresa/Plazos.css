@@ -1,0 +1,141 @@
+/* Hace la tabla de plazos desplazable horizontalmente */
+.plazos-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+.plazos-container {
+  background: var(--color-bg-main);
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px #0001;
+  padding: 2rem 1rem;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  color: var(--color-text-dark);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  animation: fadeInPlazos 0.7s cubic-bezier(.4,0,.2,1);
+}
+
+@keyframes fadeInPlazos {
+  from { opacity: 0; transform: translateY(30px);}
+  to   { opacity: 1; transform: translateY(0);}
+}
+
+.plazos-titulo {
+  margin-bottom: 1.5rem;
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.plazos-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.plazo-input {
+  width: 120px;
+  font-size: 0.95rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.4rem;
+  border: 1px solid #d0d7de;
+  background: #fff;
+}
+
+.plazo-btn {
+  min-width: 110px;
+  margin-left: 0.5rem;
+}
+
+.tabla-plazos {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-bg-secondary);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.tabla-plazos th, .tabla-plazos td {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 0.97rem;
+  padding: 0.4rem 0.5rem;
+}
+
+.tabla-plazos th {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+  font-weight: 700;
+}
+
+.tabla-plazos tr {
+  transition: background 0.2s;
+}
+
+.tabla-plazos tr:nth-child(even) {
+  background: var(--color-bg-main);
+}
+
+.tabla-plazos tr:hover {
+  background: var(--color-bg-secondary);
+}
+
+.tabla-plazos td {
+  color: var(--color-text-dark);
+}
+
+.tabla-plazos tr:hover td {
+  color: var(--color-text-dark);
+}
+
+.btn-editar-plazo {
+  background: var(--color-bg-secondary);
+  color: var(--color-accent);
+  border: 1.5px solid var(--color-accent);
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+.btn-editar-plazo:hover {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+}
+
+@media (max-width: 900px) {
+  .plazos-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .plazo-input {
+    width: 100%;
+    margin-bottom: 0.3rem;
+  }
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  padding: 0;
+  margin: 0;
+}
+
+/* Quitar flechas en Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Quitar flechas en Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+    appearance: textfield;
+}

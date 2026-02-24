@@ -1,0 +1,190 @@
+.agregar-cliente-form {
+  background: var(--color-bg-main);
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px var(--color-shadow), 0 1.5px 3px rgba(0,0,0,0.07);
+  margin: 2rem auto;
+  padding: 2.5rem 2rem 2rem 2rem;
+  max-width: 900px;
+  color: var(--color-text-main);
+  animation: fadeIn 0.7s;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+}
+
+.agregar-cliente-form fieldset {
+  border: none;
+  margin: 0 0 1.5rem 0;
+  padding: 0 0 1rem 0;
+  background: transparent;
+  color: var(--color-accent);
+  border-radius: 1rem 1rem 0 0;
+}
+
+.agregar-cliente-form legend {
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 8px 0 8px 0;
+  color: var(--color-accent);
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #0004;
+  margin-bottom: 0.5rem;
+}
+
+.agregar-cliente-form .form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  background: transparent;
+  padding: 0.5rem 0;
+  margin-bottom: 0.5rem;
+}
+
+.agregar-cliente-form label {
+  flex: 1 1 30%;
+  min-width: 180px;
+  color: var(--color-text-main);
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.agregar-cliente-form label > span.required {
+  display: inline;
+  margin-left: 4px;
+  font-size: 1em;
+  vertical-align: middle;
+  position: static;
+}
+
+.agregar-cliente-form label > input,
+.agregar-cliente-form label > select {
+  margin-top: 4px;
+}
+
+.agregar-cliente-form input[type="text"],
+.agregar-cliente-form input[type="email"],
+.agregar-cliente-form input[type="tel"],
+.agregar-cliente-form input[type="number"],
+.agregar-cliente-form select {
+  padding: 0.5rem 1rem;
+  border: 1.5px solid #adb5bd;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  background: #e9ecef;
+  color: #343a40;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.agregar-cliente-form input:focus,
+.agregar-cliente-form select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px var(--color-accent)44;
+  background: var(--color-bg-main);
+  color: #fff;
+  outline: none;
+}
+
+.agregar-cliente-form .required {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+.agregar-cliente-form .form-actions {
+  background: transparent;
+  padding: 1rem 0 0 0;
+  text-align: right;
+}
+
+.agregar-cliente-form button[type="submit"] {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+  border: none;
+  padding: 0.7rem 2.2rem;
+  border-radius: 0.75rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 2px 8px var(--color-accent)33;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.agregar-cliente-form button[type="submit"]:hover,
+.agregar-cliente-form button[type="submit"]:focus {
+  background: var(--color-bg-main);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 4px 16px var(--color-accent)33;
+}
+
+.agregar-cliente-form .required-note {
+  color: #e74c3c;
+  font-size: 0.98rem;
+  padding: 0.7rem 0 0 0;
+  background: transparent;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.btn-ver-archivo {
+  background: var(--color-bg-main);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  padding: 0.5rem 1.3rem;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 8px;
+  margin-bottom: 0.5rem;
+  margin-top: 0.5rem;
+  transition: background 0.2s, color 0.2s, border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px var(--color-accent)33;
+}
+
+.btn-ver-archivo:hover,
+.btn-ver-archivo:focus {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+  border: 2px solid var(--color-accent);
+  outline: none;
+  box-shadow: 0 4px 16px var(--color-accent)33;
+}
+
+.btn-cerrar {
+  background: #c0392b;
+  color: #fff;
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+  margin-right: 0.4rem;
+  margin-bottom: 0.3rem;
+  padding: 0.35rem 0.9rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-cerrar:hover {
+  background: #e74c3c;
+  transform: scale(1.08) rotate(2deg);
+  box-shadow: 0 2px 8px #c0392b44;
+}
+
+@media (max-width: 700px) {
+  .agregar-cliente-form {
+    padding: 1.5rem 0.5rem 1rem 0.5rem;
+    min-width: 90vw;
+  }
+  .agregar-cliente-form .form-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98);}
+  to { opacity: 1; transform: scale(1);}
+}

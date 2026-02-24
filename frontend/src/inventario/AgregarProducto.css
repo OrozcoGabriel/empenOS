@@ -1,0 +1,97 @@
+.form-agregar-producto {
+  background: var(--color-bg-main);
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px var(--color-shadow), 0 1.5px 3px rgba(0,0,0,0.07);
+  padding: 2.5rem 2rem 2rem 2rem;
+  margin: 2rem auto;
+  max-width: 600px;
+  color: var(--color-text-main);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  animation: fadeInCategorias 0.7s cubic-bezier(.4,0,.2,1);
+}
+
+@keyframes fadeInCategorias {
+  from { opacity: 0; transform: translateY(30px);}
+  to   { opacity: 1; transform: translateY(0);}
+}
+
+.fieldset-producto {
+  border: 1.5px solid var(--color-accent);
+  border-radius: 0.75rem;
+  margin-bottom: 18px;
+  padding: 14px 16px 12px 16px;
+  background: #2d3a4b;
+}
+
+.legend-producto {
+  color: var(--color-accent);
+  font-weight: bold;
+  font-size: 1.08em;
+  padding: 0 8px;
+  letter-spacing: 1px;
+}
+
+.row-producto {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 10px;
+}
+
+.col-producto {
+  flex: 1;
+  min-width: 120px;
+}
+
+.input-producto {
+  width: 100%;
+  padding: 6px 10px;
+  margin-top: 2px;
+  margin-bottom: 8px;
+  border: 1.5px solid #b3d7f7;
+  border-radius: 0.5rem;
+  font-size: 1em;
+  background: var(--color-bg-main);
+  color: var(--color-text-main);
+  transition: border 0.2s, background 0.2s;
+}
+.input-producto:focus {
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-bg-main);
+  outline: none;
+  color: var(--color-accent);
+}
+
+.btn-guardar-producto {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+  border: none;
+  padding: 10px 32px;
+  border-radius: 0.7rem;
+  font-size: 1.08em;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px var(--color-shadow);
+  animation: bounceIn 0.7s;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+.btn-guardar-producto:hover {
+  background: var(--color-bg-main);
+  color: var(--color-accent);
+  border: 1.5px solid var(--color-accent);
+  transform: scale(1.04);
+}
+
+@keyframes bounceIn {
+  0%   { transform: scale(0.8);}
+  60%  { transform: scale(1.08);}
+  100% { transform: scale(1);}
+}
+
+label {
+  font-weight: 500;
+  color: var(--color-accent);
+  display: block;
+  margin-bottom: 2px;
+}

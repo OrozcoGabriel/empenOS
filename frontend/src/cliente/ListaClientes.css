@@ -1,0 +1,150 @@
+.clientes-lista-container {
+  background: var(--color-bg-main);
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px var(--color-shadow), 0 1.5px 3px rgba(0,0,0,0.07);
+  padding: 2.5rem 2rem 2rem 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  color: var(--color-text-dark); /* Cambiado a texto oscuro */
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  animation: fadeInClientes 0.7s cubic-bezier(.4,0,.2,1);
+}
+
+.clientes-titulo {
+  margin-bottom: 1.5rem;
+  color: var(--color-text-dark); /* Cambiado a texto oscuro */
+  font-size: 1.7rem;
+  font-weight: 700;
+  text-align: left;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #0002;
+}
+
+.clientes-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background: var(--color-bg-secondary);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  color: var(--color-text-dark); /* Texto oscuro en tabla */
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.clientes-tabla th, .clientes-tabla td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1.5px solid var(--color-accent)33;
+  text-align: left;
+}
+
+.clientes-tabla th {
+  background: var(--color-bg-main);
+  color: var(--color-text-dark); /* Texto oscuro en encabezado */
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.clientes-tabla tr {
+  transition: background 0.2s;
+}
+
+.clientes-tabla tr:hover {
+  background: var(--color-accent-light);
+}
+
+.clientes-nombre {
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.btn-ver, .btn-editar, .btn-eliminar {
+  background: var(--color-bg-main);
+  color: var(--color-text-dark);
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  margin-right: 0.3rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 1px 4px var(--color-shadow);
+}
+
+.btn-exportar-csv {
+  background: var(--color-gray-500);
+  color: var(--color-text-white);
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  margin-right: 0.3rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 1px 4px var(--color-shadow);
+}
+
+.btn-ver:hover, .btn-editar:hover, .btn-exportar-csv:hover {
+  background: var(--color-bg-secondary);
+  color: var(--color-text-dark);
+}
+
+.btn-eliminar {
+  background: var(--color-danger);
+  color: #fff;
+}
+
+.btn-eliminar:hover {
+  background: #c0392b;
+}
+
+.btn-editar {
+  background: #00b050 !important; /* Verde fuerte */
+  color: #fff !important;
+}
+
+.btn-editar:hover {
+  background: #9e0000 !important; /* Verde aún más fuerte al pasar el mouse */
+  color: #fff !important;
+}
+
+.clientes-busqueda {
+  border: 1.5px solid var(--color-bg-main);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  color: var(--color-text-dark);
+  background: #fff;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.clientes-busqueda:focus {
+  border-color: var(--color-accent);
+}
+
+.clientes-loading, .clientes-vacio {
+  text-align: center;
+  color: var(--color-text-dark);
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .clientes-lista-container {
+    padding: 1rem;
+  }
+  .clientes-titulo {
+    font-size: 1.2rem;
+  }
+  .clientes-tabla th, .clientes-tabla td {
+    padding: 0.5rem 0.5rem;
+  }
+}
+
+@keyframes fadeInClientes {
+  from { opacity: 0; transform: translateY(30px);}
+  to   { opacity: 1; transform: translateY(0);}
+}

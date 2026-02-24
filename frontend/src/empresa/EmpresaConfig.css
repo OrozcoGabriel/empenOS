@@ -1,0 +1,80 @@
+.empresa-config-root {
+  background: linear-gradient(135deg, var(--color-bg-secondary) 60%, var(--color-accent) 100%);
+  border-radius: 24px;
+  margin: 0 auto;
+  max-width: 900px;
+  box-shadow: 0 4px 32px #0001;
+  animation: fadeIn 0.7s;
+}
+
+.empresa-config-title {
+  color: var(--color-accent);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #0004;
+  text-align: center;
+}
+
+.empresa-config-form {
+  background: var(--color-bg-main);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px var(--color-shadow);
+  padding: 2.5rem 2rem 2rem 2rem;
+  color: #f4f4f4;
+  animation: fadeIn 0.7s;
+}
+
+.empresa-config-section {
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.form-label {
+  color: var(--color-accent);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.form-control,
+.form-select {
+  background: var(--color-bg-secondary);
+  color: #000000;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  transition: border 0.2s, box-shadow 0.2s;
+  font-weight: 500;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px var(--color-accent)44;
+  background: #263447;
+  color: #fff;
+}
+
+.empresa-config-btn {
+  background: var(--color-accent);
+  color: var(--color-bg-main);
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 2.2rem;
+  box-shadow: 0 2px 8px var(--color-accent)33;
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.empresa-config-btn:hover {
+  background: var(--color-bg-main);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  transform: translateY(-2px) scale(1.03);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98);}
+  to { opacity: 1; transform: scale(1);}
+}
